@@ -1,0 +1,161 @@
+@media (prefers-color-scheme: dark) {
+  /* 整体背景与字体 */
+  body {
+    background-color: #000 !important;
+    color: #fff !important;
+  }
+
+  /* 明亮背景适配为深色 */
+  .bg-light,
+  .bg-white {
+    background-color: #111 !important;
+    color: #fff !important;
+  }
+
+  /* 表单、输入控件 */
+  input,
+  select,
+  textarea,
+  option,
+  .form-control,
+  .form-select {
+    background-color: #111 !important;
+    color: #fff !important;
+    border-color: #555 !important;
+  }
+
+  input::placeholder,
+  textarea::placeholder,
+  .form-control::placeholder {
+    color: #aaa !important;
+  }
+
+  .form-control:focus,
+  .form-select:focus {
+    background-color: #1a1a1a !important;
+    border-color: #888 !important;
+    color: #fff !important;
+    box-shadow: none !important;
+  }
+
+  /* 下拉选项兼容 */
+  select option {
+    background-color: #000 !important;
+    color: #fff !important;
+  }
+
+  /* 标题与正文字体 */
+  h1, h2, h3, h4, h5, h6,
+  p, div, span, label,
+  th, td, .form-label {
+    color: #fff !important;
+  }
+
+  .text-muted {
+    color: #aaa !important;
+  }
+
+  /* 表格适配 */
+  .table,
+  .table th,
+  .table td,
+  .table thead,
+  .table-bordered,
+  .table-bordered th,
+  .table-bordered td,
+  .table-light,
+  .table-secondary {
+    background-color: #000 !important;
+    color: #fff !important;
+    border-color: #fff !important;
+  }
+
+  /* 按钮适配 */
+  .btn,
+  .btn-primary,
+  .btn-success,
+  .btn-warning,
+  .btn-info,
+  .btn-outline-primary,
+  .btn-outline-secondary,
+  .btn-outline-success,
+  .btn-outline-warning,
+  .btn-outline-info {
+    color: #fff !important;
+  }
+
+  .btn-outline-secondary {
+    border-color: #aaa !important;
+  }
+
+  .btn-outline-secondary:hover {
+    background-color: #444 !important;
+    border-color: #ccc !important;
+  }
+
+  /* 链接颜色增强 */
+  a {
+    color: #91c8ff !important;
+  }
+
+  a:hover {
+    color: #a6d1ff !important;
+  }
+
+  /* 卡片、阴影、边框 */
+  .card,
+  .modal-content,
+  .dropdown-menu,
+  .shadow-sm {
+    background-color: #000 !important;
+    color: #fff !important;
+    border-color: #444 !important;
+    box-shadow: none !important;
+  }
+
+  .border {
+    border-color: #555 !important;
+  }
+
+  /* 警告框提示 */
+  .alert {
+    background-color: #111 !important;
+    color: #fff !important;
+    border-color: #555 !important;
+  }
+
+  /* 导航栏适配 */
+  .navbar,
+  .navbar-light {
+    background-color: #000 !important;
+    color: #fff !important;
+  }
+
+  .navbar .small,
+  .navbar span,
+  .navbar .dropdown-toggle {
+    color: #fff !important;
+  }
+
+  /* 下拉菜单 */
+  .dropdown-menu {
+    background-color: #111 !important;
+    color: #fff !important;
+    border-color: #444 !important;
+  }
+
+  .dropdown-menu .dropdown-item {
+    color: #fff !important;
+  }
+
+  .dropdown-menu .dropdown-item:hover,
+  .dropdown-menu .dropdown-item:focus {
+    background-color: #222 !important;
+    color: #fff !important;
+  }
+
+  .dropdown-divider {
+    border-top-color: #555 !important;
+  }
+  
+}
