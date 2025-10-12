@@ -33,6 +33,11 @@
 - **数据库备份**：支持一键导出 SQL 备份，自动下载。  
 - **访问日志**：记录访问时间、IP、设备信息，可用于统计访客来源。  
 - **界面体验**：统一使用 Tabler UI，支持响应式布局与深浅色模式（部分页面黑暗模式适配存在Bug）。  
+## 截图展示
+![Uploading Snipaste_2025-10-09_23-03-14.png…]()
+
+
+
 
 ---
 ## 📧 邮件发送与自动化
@@ -109,5 +114,6 @@ https://yourdomain/send_last_month_report.php.php?token=YOUR_TOKEN
 欢迎有经验的开发者通过 Issue 或 Pull Request 帮助完善和改进。  
 
 ## 🙌 贡献
+
 
 欢迎提交 Issue 或 Pull Request，一起改进功能和体验。
