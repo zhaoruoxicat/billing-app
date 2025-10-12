@@ -1,4 +1,4 @@
-# 📒 Billing App - 记账软件
+<img width="1112" height="339" alt="Snipaste_2025-10-09_23-07-00" src="https://github.com/user-attachments/assets/851fb224-b2d9-4a76-87cf-ccc145139174" /># 📒 Billing App - 记账软件
 
 一个基于 **PHP 8.4 + MySQL** 的轻量级个人记账软件，支持日常消费、饮品、外卖等多维度记录与统计，提供预算管理、报表分析和邮件提醒功能。界面使用 [Tabler UI](https://github.com/tabler/tabler)，邮件发送基于 [PHPMailer](https://github.com/PHPMailer/PHPMailer)。
 
@@ -34,10 +34,22 @@
 - **访问日志**：记录访问时间、IP、设备信息，可用于统计访客来源。  
 - **界面体验**：统一使用 Tabler UI，支持响应式布局与深浅色模式（部分页面黑暗模式适配存在Bug）。  
 ## 截图展示
-![Uploading Snipaste_2025-10-09_23-03-14.png…]()
-
-
-
+<img width="1120" height="944" alt="Snipaste_2025-10-09_23-03-14" src="https://github.com/user-attachments/assets/d8610917-3fdb-407b-b7ab-2cba00f285c9" />
+<img width="1116" height="935" alt="Snipaste_2025-10-09_23-03-47" src="https://github.com/user-attachments/assets/b5bb9f09-562b-4302-8fe6-7d84845e99a1" />
+<img width="1106" height="937" alt="Snipaste_2025-10-09_23-03-56" src="https://github.com/user-attachments/assets/d96ee26f-257a-48f1-b552-3f885785fc6f" />
+<img width="1120" height="687" alt="Snipaste_2025-10-09_23-04-04" src="https://github.com/user-attachments/assets/710ce798-138b-4733-b8a5-bf8801608720" />
+<img width="1111" height="816" alt="Snipaste_2025-10-09_23-05-04" src="https://github.com/user-attachments/assets/86fe300a-c5fb-4f39-ae03-bd638ec25e54" />
+<img width="1108" height="945" alt="Snipaste_2025-10-09_23-05-19" src="https://github.com/user-attachments/assets/afdafcf3-eea6-4b93-a781-47ff445abe72" />
+<img width="1136" height="904" alt="Snipaste_2025-10-09_23-05-27" src="https://github.com/user-attachments/assets/ec59185d-dbfa-4037-8409-1db857a4dd45" />
+<img width="1145" height="946" alt="Snipaste_2025-10-09_23-05-36" src="https://github.com/user-attachments/assets/b9fd7b12-13d7-42e2-b1ae-e5fb666459e8" />
+<img width="1126" height="935" alt="Snipaste_2025-10-09_23-05-45" src="https://github.com/user-attachments/assets/0038b009-c888-4688-91a6-2c0899a18972" />
+<img width="1113" height="535" alt="Snipaste_2025-10-09_23-06-06" src="https://github.com/user-attachments/assets/867fad55-0505-4a3d-bbe1-5f3e60a58132" />
+<img width="1127" height="604" alt="Snipaste_2025-10-09_23-06-37" src="https://github.com/user-attachments/assets/7dee174a-9709-4f69-963e-ebd105d71e8f" />
+<img width="1112" height="339" alt="Snipaste_2025-10-09_23-07-00" src="https://github.com/user-attachments/assets/699f6450-f929-4e0e-b5f2-23917e5c2461" />
+<img width="761" height="306" alt="Snipaste_2025-10-09_23-07-08" src="https://github.com/user-attachments/assets/b8854288-c466-4098-9983-601658b7834e" />
+<img width="1105" height="614" alt="Snipaste_2025-10-09_23-07-16" src="https://github.com/user-attachments/assets/822f4ebc-9a92-4d54-8e50-866787df910c" />
+<img width="1110" height="631" alt="Snipaste_2025-10-09_23-07-33" src="https://github.com/user-attachments/assets/0abc84ea-8706-4f5b-abd4-72fea628e871" />
+<img width="1505" height="577" alt="Snipaste_2025-10-09_23-07-51" src="https://github.com/user-attachments/assets/02a92342-bfd0-4b81-8ec3-902ef8c9f394" />
 
 ---
 ## 📧 邮件发送与自动化
@@ -117,3 +129,4 @@ https://yourdomain/send_last_month_report.php.php?token=YOUR_TOKEN
 
 
 欢迎提交 Issue 或 Pull Request，一起改进功能和体验。
+
