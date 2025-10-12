@@ -1,4 +1,4 @@
-<img width="1112" height="339" alt="Snipaste_2025-10-09_23-07-00" src="https://github.com/user-attachments/assets/851fb224-b2d9-4a76-87cf-ccc145139174" /># 📒 Billing App - 记账软件
+# 📒 Billing App - 记账软件
 
 一个基于 **PHP 8.4 + MySQL** 的轻量级个人记账软件，支持日常消费、饮品、外卖等多维度记录与统计，提供预算管理、报表分析和邮件提醒功能。界面使用 [Tabler UI](https://github.com/tabler/tabler)，邮件发送基于 [PHPMailer](https://github.com/PHPMailer/PHPMailer)。
 
@@ -129,4 +129,5 @@ https://yourdomain/send_last_month_report.php.php?token=YOUR_TOKEN
 
 
 欢迎提交 Issue 或 Pull Request，一起改进功能和体验。
+
 
